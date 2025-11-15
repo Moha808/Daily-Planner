@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📅 Daily Planner Pro</h1>
+            <div class="date-display" id="dateDisplay"></div>
+        </div>
+
+        <div class="main-content">
+            <div class="input-section">
+                <div class="priority-selector">
+                    <label>Priority:</label>
+                    <button class="priority-btn low active" data-priority="low">Low</button>
+                    <button class="priority-btn medium" data-priority="medium">Medium</button>
+                    <button class="priority-btn high" data-priority="high">High</button>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="taskInput" placeholder="What needs to be done today?" maxlength="100">
+                    <button class="add-btn" onclick="addTask()">Add Task</button>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalTasks">0</div>
+                    <div class="stat-label">Total</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="completedTasks">0</div>
+                    <div class="stat-label">Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="pendingTasks">0</div>
+                    <div class="stat-label">Pending</div>
+                </div>
+            </div>
+
+            <div class="tasks-header">
+                <h2 class="tasks-title">Today's Tasks</h2>
+                <button class="clear-btn" onclick="clearCompleted()">Clear Completed</button>
+            </div>
+
+            <ul id="tasksList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
